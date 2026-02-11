@@ -1,6 +1,6 @@
 import React from "react";
-import CoverImg from "../../assets/hero/hero_cover.jpg";
-import HeroPng from "../../assets/hero/hero_png.png";
+import CoverImg from "../assets/hero/hero_cover.jpg";
+import HeroPng from "../assets/hero/hero_png.png";
 
 const bgImage = {
   backgroundImage: `url(${CoverImg})`,
